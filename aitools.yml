@@ -19,7 +19,7 @@ services:
     restart: unless-stopped
     privileged: true
     ports:
-      - "127.0.0.1:${PORT_CHROMADB}:8000"
+      - "127.0.0.1:8000:8000"
     environment:
       - IS_PERSISTENT=TRUE
       - PERSIST_DIRECTORY=/chroma_data
@@ -35,7 +35,7 @@ services:
     restart: unless-stopped
     privileged: true
     ports:
-      - "127.0.0.1:${PORT_OLLAMA}:11434"
+      - "127.0.0.1:11434:11434"
     environment:
       - OLLAMA_KEEP_ALIVE=24h
       - OLLAMA_HOST=0.0.0.0
