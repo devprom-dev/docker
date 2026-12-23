@@ -49,7 +49,7 @@ services:
     entrypoint: >
       /bin/sh -c "
       sleep 10;
-      curl http://127.0.0.1:11434/api/pull -d '{\"model\": \"nomic-embed-text-v2-moe\"}';
+      curl http://ollama:11434/api/pull -d '{\"model\": \"nomic-embed-text-v2-moe\"}';
       exit 0;
       "
 
